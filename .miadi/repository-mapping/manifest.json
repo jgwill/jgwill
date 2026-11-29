@@ -1,0 +1,8 @@
+{
+  "schema": "medicine-wheel/repository-mapping",
+  "version": 1,
+  "owner": "jgwill",
+  "hub": "jgwill/jgwill",
+  "kind": "meta",
+  "description": "Guillaume's meta hub: what each public jgwill repository is, its lifecycle, purpose, git reading and relations. Private repositories are not listed here, because this repository is public."
+}
